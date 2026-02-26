@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo, useCallback, createContext, useContext } from 'react';
-import { ChevronRight, ChevronLeft, Check, Bell, Zap, ChevronDown, ArrowRight, X, Home, BarChart2, AlertTriangle, User, Menu, Shield, TrendingDown, TrendingUp, Wifi, Sun, Droplets, Car, Thermometer, Waves, Award, Flame, Leaf, Target, Search, Wrench, Settings, Play, Square, RotateCcw, DollarSign } from 'lucide-react';
+import { ChevronRight, ChevronLeft, Check, Bell, Zap, ChevronDown, ArrowRight, X, Home, BarChart2, AlertTriangle, User, Menu, Shield, ShieldCheck, TrendingDown, TrendingUp, Wifi, Sun, Droplets, Car, Thermometer, Waves, Award, Flame, Leaf, Target, Search, Wrench, Settings, Play, Square, RotateCcw, DollarSign } from 'lucide-react';
 
 /* ═══════════════════════════════════════════════════════════════
    FPL HOME ENERGY MANAGEMENT SYSTEM — CEO DEMO v15
@@ -1330,27 +1330,35 @@ const ValueProp = ({ onConnect, onSkip }) => {
           </div>
 
           <Stagger delay={80}>
-            {/* ── Value Card — Protection + Savings ── */}
+            {/* ── Greeting ── */}
+            <div className="mb-5">
+              <h1 style={{ fontSize: 24, fontWeight: 300, color: C.textPrimary }}>Hi Armando</h1>
+              <p style={{ fontSize: 14, color: C.textSecondary, marginTop: 4, lineHeight: 1.5 }}>
+                Let's set up your home energy protection.
+              </p>
+            </div>
+
+            {/* ── Value Card — Smarter Energy + Longer-Lasting Devices ── */}
             <div>
               <GlassCard className="p-5 mb-6" gradient>
                 <div className="flex items-center gap-4 pb-4" style={{ borderBottom: `1px solid ${C.divider}` }}>
                   <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
                     style={{ background: `${C.fplBlue}12` }}>
-                    <Shield size={20} color={C.fplBlue} strokeWidth={1.8} />
+                    <TrendingDown size={20} color={C.fplBlue} strokeWidth={1.8} />
                   </div>
                   <div>
-                    <div style={{ fontSize: 15, fontWeight: 700, color: C.textPrimary }}>Protection</div>
-                    <div style={{ fontSize: 13, color: C.textSecondary, marginTop: 2, lineHeight: 1.5 }}>We spot issues early, recommend a fix, and help you connect with a trusted contractor if needed.</div>
+                    <div style={{ fontSize: 15, fontWeight: 700, color: C.textPrimary }}>Smarter Energy</div>
+                    <div style={{ fontSize: 13, color: C.textSecondary, marginTop: 2, lineHeight: 1.5 }}>We shift energy use to lower-cost hours — saving you money without changing your routine.</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 pt-4">
                   <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
                     style={{ background: `${C.green}12` }}>
-                    <DollarSign size={20} color={C.green} strokeWidth={1.8} />
+                    <ShieldCheck size={20} color={C.green} strokeWidth={1.8} />
                   </div>
                   <div>
-                    <div style={{ fontSize: 15, fontWeight: 700, color: C.textPrimary }}>Savings</div>
-                    <div style={{ fontSize: 13, color: C.textSecondary, marginTop: 2, lineHeight: 1.5 }}>We shift your devices to cheaper hours and earn you bill credits automatically.</div>
+                    <div style={{ fontSize: 15, fontWeight: 700, color: C.textPrimary }}>Longer-Lasting Devices</div>
+                    <div style={{ fontSize: 13, color: C.textSecondary, marginTop: 2, lineHeight: 1.5 }}>We keep your devices running efficiently and alert you early if something needs attention.</div>
                   </div>
                 </div>
               </GlassCard>
